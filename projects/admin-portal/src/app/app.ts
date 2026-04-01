@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { UserService, UserCardComponent } from 'shared';
 
@@ -13,4 +13,9 @@ export class App {
   userService = inject(UserService);
   users = this.userService.getUsers();
   title = 'Admin Portal';
+  activePage = signal<'dashboard' | 'workspace-guide'>('dashboard');
+
+  setActivePage(page: 'dashboard' | 'workspace-guide'): void {
+    this.activePage.set(page);
+  }
 }

@@ -7,10 +7,10 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "start:admin": "ng serve --project=admin-portal --port=4200",
-    "start:customer": "ng serve --project=customer-portal --port=4201",
+    "start:admin": "ng serve --project=admin-portal --port=5200",
+    "start:customer": "ng serve --project=customer-portal --port=5201",
     "start:both": "npm run start:admin & npm run start:customer",
-    "start:both:open": "npm run start:admin & npm run start:customer & sleep 8 && (open http://localhost:4200 http://localhost:4201 2>/dev/null || xdg-open http://localhost:4200 && xdg-open http://localhost:4201)",
+    "start:both:open": "npm run start:admin & npm run start:customer & sleep 8 && (open http://localhost:5200 http://localhost:5201 2>/dev/null || xdg-open http://localhost:5200 && xdg-open http://localhost:5201)",
     "build:admin": "ng build admin-portal",
     "build:customer": "ng build customer-portal",
     "build:all": "npm run build:admin && npm run build:customer"

@@ -1,1006 +1,850 @@
-<div class="customer-container">
-  <!-- Header/Navbar -->
-  <header class="customer-header">
-    <div class="navbar">
-      <div class="navbar-left">
-        <span class="logo-icon">🛍️</span>
+<div class="shop-shell">
+  <header class="topbar">
+    <div class="brand-wrap">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <div class="brand-copy">
         <h1>ShopHub</h1>
+        <p>Curated tech and lifestyle picks</p>
       </div>
-      
-      <nav class="nav-links">
-        <a class="nav-link active">Home</a>
-        <a class="nav-link">Categories</a>
-        <a class="nav-link">Deals</a>
-        <a class="nav-link">Account</a>
-      </nav>
+    </div>
 
-      <div class="navbar-right">
-        <div class="search-bar">
-          <input type="text" placeholder="Search products...">
-          <button class="btn-search">🔍</button>
-        </div>
-        <button class="btn-cart">
-          <span class="cart-icon">🛒</span>
-          <span class="cart-count">3</span>
-        </button>
-        <button class="btn-account">👤</button>
-      </div>
+    <nav class="menu" aria-label="Main navigation">
+      <a href="#" class="menu-link active">Home</a>
+      <a href="#" class="menu-link">Collections</a>
+      <a href="#" class="menu-link">Flash Deals</a>
+      <a href="#" class="menu-link">Orders</a>
+    </nav>
+
+    <div class="actions">
+      <label class="search" aria-label="Search products">
+        <span aria-hidden="true">⌕</span>
+        <input type="text" placeholder="Search accessories, devices, bundles" />
+      </label>
+      <button type="button" class="icon-btn" aria-label="Wishlist">♡</button>
+      <button type="button" class="icon-btn cart-btn" aria-label="Cart">
+        🛒
+        <span class="cart-count">3</span>
+      </button>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <h2>Summer Collection 2026</h2>
-      <p>Discover amazing deals on thousands of products</p>
-      <button class="btn-primary">Shop Now</button>
-    </div>
-  </section>
-
-  <!-- Main Content -->
-  <main class="customer-main">
-    <!-- Featured Products -->
-    <section class="featured-section">
-      <h2>Featured Products</h2>
-      <div class="products-grid">
-        <div class="product-card">
-          <div class="product-image">📱</div>
-          <h3>Smartphone X1</h3>
-          <p class="brand">TechBrand</p>
-          <div class="price">
-            <span class="current">$499</span>
-            <span class="original">$599</span>
-          </div>
-          <div class="rating">⭐⭐⭐⭐⭐ (128)</div>
-          <button class="btn-add-cart">Add to Cart</button>
+  <main class="content">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">New Arrival Week</p>
+        <h2>Design-first Gear for Everyday Power Users</h2>
+        <p>
+          Discover handpicked devices, audio, and desk tools with fast delivery, easy returns,
+          and member-only bundles.
+        </p>
+        <div class="hero-cta">
+          <button type="button" class="btn-primary">Shop Featured</button>
+          <button type="button" class="btn-ghost">Explore Catalog</button>
         </div>
+      </div>
 
-        <div class="product-card">
-          <div class="product-image">⌚</div>
-          <h3>Smart Watch Pro</h3>
-          <p class="brand">TechBrand</p>
-          <div class="price">
-            <span class="current">$299</span>
-            <span class="original">$399</span>
-          </div>
-          <div class="rating">⭐⭐⭐⭐⭐ (95)</div>
-          <button class="btn-add-cart">Add to Cart</button>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">📷</div>
-          <h3>Camera 4K HD</h3>
-          <p class="brand">ImagePro</p>
-          <div class="price">
-            <span class="current">$799</span>
-            <span class="original">$999</span>
-          </div>
-          <div class="rating">⭐⭐⭐⭐⭐ (82)</div>
-          <button class="btn-add-cart">Add to Cart</button>
-        </div>
-
-        <div class="product-card">
-          <div class="product-image">🎧</div>
-          <h3>Wireless Headphones</h3>
-          <p class="brand">AudioMax</p>
-          <div class="price">
-            <span class="current">$149</span>
-            <span class="original">$199</span>
-          </div>
-          <div class="rating">⭐⭐⭐⭐ (245)</div>
-          <button class="btn-add-cart">Add to Cart</button>
-        </div>
+      <div class="hero-panel" aria-label="Current offer details">
+        <p class="panel-label">Today Only</p>
+        <h3>Creator Kit Bundle</h3>
+        <p class="price-row">
+          <span class="now">$349</span>
+          <span class="was">$479</span>
+        </p>
+        <p class="panel-note">Includes headphones, webcam, and mechanical keyboard.</p>
+        <button type="button" class="btn-panel">Add Bundle</button>
       </div>
     </section>
 
-    <!-- Customer Section Layout -->
-    <div class="customer-content">
-      <!-- Left Sidebar - Account & Orders -->
-      <aside class="customer-sidebar">
-        <div class="sidebar-card account-card">
-          <h3>Your Account</h3>
-          <div class="account-info">
-            <div class="account-avatar">C</div>
-            <div class="account-details">
-              <p class="account-name">Customer User</p>
-              <p class="account-email">customer@example.com</p>
-              <p class="account-member">Member since 2024</p>
-            </div>
-          </div>
-          <button class="btn-secondary">Edit Profile</button>
-          <button class="btn-secondary">Settings</button>
+    <section class="category-rail" aria-label="Popular categories">
+      <button type="button" class="chip active">All</button>
+      <button type="button" class="chip">Mobiles</button>
+      <button type="button" class="chip">Wearables</button>
+      <button type="button" class="chip">Audio</button>
+      <button type="button" class="chip">Cameras</button>
+      <button type="button" class="chip">Workspace</button>
+    </section>
+
+    <div class="store-grid">
+      <section class="catalog panel">
+        <div class="section-head">
+          <h3>Featured Picks</h3>
+          <a href="#">View all</a>
         </div>
 
-        <div class="sidebar-card orders-card">
-          <h3>Recent Orders</h3>
-          <div class="orders-list">
-            <div class="order-item">
-              <span class="order-id">#ORD-2024-1234</span>
-              <span class="order-status">Delivered</span>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="thumb gradient-a">📱</div>
+            <h4>Nova Phone X1</h4>
+            <p class="meta">128GB · Midnight Black</p>
+            <div class="price-line">
+              <span class="new-price">$499</span>
+              <span class="old-price">$599</span>
             </div>
-            <div class="order-item">
-              <span class="order-id">#ORD-2024-1235</span>
-              <span class="order-status">Shipped</span>
-            </div>
-            <div class="order-item">
-              <span class="order-id">#ORD-2024-1236</span>
-              <span class="order-status">Processing</span>
-            </div>
-          </div>
-          <button class="btn-secondary">View All Orders</button>
-        </div>
+            <button type="button" class="mini-btn">Add to cart</button>
+          </article>
 
-        <div class="sidebar-card favorites-card">
-          <h3>Wishlist</h3>
-          <p class="favorite-count">5 items saved</p>
-          <button class="btn-secondary">View Wishlist</button>
-        </div>
-      </aside>
+          <article class="product-card">
+            <div class="thumb gradient-b">⌚</div>
+            <h4>Pulse Watch Pro</h4>
+            <p class="meta">GPS · 7-day battery</p>
+            <div class="price-line">
+              <span class="new-price">$299</span>
+              <span class="old-price">$399</span>
+            </div>
+            <button type="button" class="mini-btn">Add to cart</button>
+          </article>
 
-      <!-- Right Content - Users & Cart -->
-      <section class="customer-content-area">
-        <!-- Shopping Cart -->
-        <div class="shopping-cart">
-          <h3>Shopping Cart <span class="badge-inline">3 items</span></h3>
-          <div class="cart-items">
-            <div class="cart-item">
-              <div class="item-image">📱</div>
-              <div class="item-details">
-                <h4>Smartphone X1</h4>
-                <p>Color: Black | Qty: 1</p>
-              </div>
-              <div class="item-price">$499</div>
+          <article class="product-card">
+            <div class="thumb gradient-c">🎧</div>
+            <h4>Orbit Headphones</h4>
+            <p class="meta">ANC · Studio profile</p>
+            <div class="price-line">
+              <span class="new-price">$149</span>
+              <span class="old-price">$199</span>
             </div>
-            <div class="cart-item">
-              <div class="item-image">⌚</div>
-              <div class="item-details">
-                <h4>Smart Watch Pro</h4>
-                <p>Color: Silver | Qty: 1</p>
-              </div>
-              <div class="item-price">$299</div>
-            </div>
-            <div class="cart-item">
-              <div class="item-image">🎧</div>
-              <div class="item-details">
-                <h4>Wireless Headphones</h4>
-                <p>Color: White | Qty: 1</p>
-              </div>
-              <div class="item-price">$149</div>
-            </div>
-          </div>
-          <div class="cart-summary">
-            <div class="summary-row">
-              <span>Subtotal</span>
-              <span>$947</span>
-            </div>
-            <div class="summary-row">
-              <span>Shipping</span>
-              <span>$10</span>
-            </div>
-            <div class="summary-row">
-              <span>Tax</span>
-              <span>$76.56</span>
-            </div>
-            <div class="summary-row total">
-              <span>Total</span>
-              <span>$1,033.56</span>
-            </div>
-          </div>
-          <button class="btn-checkout">Proceed to Checkout</button>
-        </div>
+            <button type="button" class="mini-btn">Add to cart</button>
+          </article>
 
-        <!-- Registered Users (SHARED) -->
-        <div class="users-section">
-          <h3>Community Members <span class="badge-inline">SHARED</span></h3>
-          <p class="section-desc">Meet other ShopHub members and view their profiles</p>
-          
-          <div *ngIf="users().length > 0" class="users-profiles">
-            <shared-user-card 
-              *ngFor="let user of users(); let i = index" 
-              [user]="user"
-              class="profile-card">
-            </shared-user-card>
-          </div>
-          <div *ngIf="users().length === 0" class="empty-message">
-            <p>No community members to display</p>
-          </div>
+          <article class="product-card">
+            <div class="thumb gradient-d">📷</div>
+            <h4>Frame 4K Camera</h4>
+            <p class="meta">Vlog lens · Stabilized</p>
+            <div class="price-line">
+              <span class="new-price">$799</span>
+              <span class="old-price">$999</span>
+            </div>
+            <button type="button" class="mini-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <div class="thumb gradient-e">⌨️</div>
+            <h4>Key Studio 75</h4>
+            <p class="meta">Hot-swap · Low-latency</p>
+            <div class="price-line">
+              <span class="new-price">$129</span>
+              <span class="old-price">$169</span>
+            </div>
+            <button type="button" class="mini-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <div class="thumb gradient-f">🖥️</div>
+            <h4>UltraWide 34"</h4>
+            <p class="meta">144Hz · HDR400</p>
+            <div class="price-line">
+              <span class="new-price">$699</span>
+              <span class="old-price">$879</span>
+            </div>
+            <button type="button" class="mini-btn">Add to cart</button>
+          </article>
         </div>
       </section>
+
+      <aside class="side-stack">
+        <section class="panel cart-panel">
+          <div class="section-head compact">
+            <h3>Cart</h3>
+            <span class="pill">3 items</span>
+          </div>
+
+          <div class="line-item">
+            <p>Nova Phone X1</p>
+            <span>$499</span>
+          </div>
+          <div class="line-item">
+            <p>Pulse Watch Pro</p>
+            <span>$299</span>
+          </div>
+          <div class="line-item">
+            <p>Orbit Headphones</p>
+            <span>$149</span>
+          </div>
+
+          <div class="summary">
+            <div><span>Subtotal</span><span>$947</span></div>
+            <div><span>Shipping</span><span>$10</span></div>
+            <div class="total"><span>Total</span><span>$957</span></div>
+          </div>
+
+          <button type="button" class="btn-primary wide">Checkout</button>
+        </section>
+
+        <section class="panel loyalty-panel">
+          <h3>Member Rewards</h3>
+          <p>Complete one more order to unlock free express delivery for 60 days.</p>
+          <div class="progress">
+            <span class="bar"></span>
+          </div>
+        </section>
+
+        <section class="panel community-panel">
+          <div class="section-head compact">
+            <h3>Community Members</h3>
+            <span class="pill shared">SHARED</span>
+          </div>
+
+          @if (users().length > 0) {
+            <div class="member-grid">
+              @for (user of users(); track user.id) {
+                <shared-user-card [user]="user" class="member-card"></shared-user-card>
+              }
+            </div>
+          } @else {
+            <p class="empty">No community members to display.</p>
+          }
+        </section>
+      </aside>
     </div>
 
-    <!-- Footer Info -->
-    <section class="info-section">
-      <h2>Why Shop With Us?</h2>
-      <div class="benefits">
-        <div class="benefit">
-          <span class="benefit-icon">🚚</span>
-          <h4>Free Shipping</h4>
-          <p>On orders over $75</p>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">🔒</span>
-          <h4>Secure Payment</h4>
-          <p>100% encrypted & safe</p>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">↩️</span>
-          <h4>Easy Returns</h4>
-          <p>30-day return policy</p>
-        </div>
-        <div class="benefit">
-          <span class="benefit-icon">💬</span>
-          <h4>Support 24/7</h4>
-          <p>Chat with our team</p>
-        </div>
-      </div>
+    <section class="value-strip panel" aria-label="Service benefits">
+      <article>
+        <h4>Fast Fulfillment</h4>
+        <p>Same-day dispatch on top 80% catalog.</p>
+      </article>
+      <article>
+        <h4>Secure Payments</h4>
+        <p>Tokenized checkout with fraud protection.</p>
+      </article>
+      <article>
+        <h4>Easy Returns</h4>
+        <p>30-day return window with doorstep pickup.</p>
+      </article>
+      <article>
+        <h4>Live Support</h4>
+        <p>24/7 chat + callback in under 5 minutes.</p>
+      </article>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="customer-footer">
-    <div class="footer-content">
-      <div class="footer-section">
-        <h4>About</h4>
-        <a href="#">About Us</a>
-        <a href="#">Careers</a>
-        <a href="#">Blog</a>
-      </div>
-      <div class="footer-section">
-        <h4>Support</h4>
-        <a href="#">Help Center</a>
-        <a href="#">Contact Us</a>
-        <a href="#">FAQ</a>
-      </div>
-      <div class="footer-section">
-        <h4>Legal</h4>
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>2026 ShopHub</p>
+      <div class="footer-links">
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
-        <a href="#">Cookies</a>
+        <a href="#">Support</a>
       </div>
-      <div class="footer-section">
-        <h4>Follow</h4>
-        <div class="social-links">
-          <a href="#">📘</a>
-          <a href="#">🐦</a>
-          <a href="#">📷</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 ShopHub. All rights reserved.</p>
     </div>
   </footer>
 </div>
 
 <style>
   * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
   }
 
   :host {
-    --primary: #ec4899;
-    --primary-dark: #be185d;
-    --secondary: #6366f1;
-    --bg-light: #f8fafc;
-    --bg-white: #ffffff;
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
-    --border: #e2e8f0;
+    --bg: #f7f7f2;
+    --panel: #ffffff;
+    --text: #1a1a1a;
+    --muted: #676767;
+    --line: #ddd9d0;
+    --primary: #b6451b;
+    --primary-deep: #8f3412;
+    --ink: #13212d;
+    --gold: #f3c65b;
   }
 
-  .customer-container {
+  .shop-shell {
     min-height: 100vh;
+    background:
+      radial-gradient(circle at 5% -10%, #ffe8d6 0, transparent 38%),
+      radial-gradient(circle at 100% 0, #d6f2ea 0, transparent 32%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
     display: flex;
     flex-direction: column;
-    background: var(--bg-light);
   }
 
-  /* Header/Navbar */
-  .customer-header {
-    background: var(--bg-white);
-    border-bottom: 1px solid var(--border);
+  .topbar {
     position: sticky;
     top: 0;
-    z-index: 100;
-  }
-
-  .navbar {
-    max-width: 1400px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
+    z-index: 20;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
     align-items: center;
-    padding: 12px 24px;
-    gap: 32px;
-  }
-
-  .navbar-left {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-shrink: 0;
-  }
-
-  .logo-icon {
-    font-size: 28px;
-  }
-
-  .navbar-left h1 {
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--primary);
-  }
-
-  .nav-links {
-    display: flex;
     gap: 24px;
-    flex: 1;
+    padding: 14px 24px;
+    border-bottom: 1px solid var(--line);
+    background: rgba(247, 247, 242, 0.88);
+    backdrop-filter: blur(8px);
   }
 
-  .nav-link {
-    color: var(--text-secondary);
+  .brand-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand-mark {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 800;
+    background: linear-gradient(135deg, #b6451b, #7a2f14);
+  }
+
+  .brand-copy h1 {
+    font-size: 1.1rem;
+    letter-spacing: 0.01em;
+  }
+
+  .brand-copy p {
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+
+  .menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .menu-link {
     text-decoration: none;
-    font-weight: 500;
-    cursor: pointer;
+    color: #3f3f3f;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding-bottom: 6px;
     border-bottom: 2px solid transparent;
-    padding-bottom: 4px;
-    transition: all 0.3s;
   }
 
-  .nav-link:hover,
-  .nav-link.active {
-    color: var(--primary);
+  .menu-link.active,
+  .menu-link:hover {
+    color: #111;
     border-bottom-color: var(--primary);
   }
 
-  .navbar-right {
+  .actions {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 10px;
   }
 
-  .search-bar {
+  .search {
     display: flex;
     align-items: center;
-    background: var(--bg-light);
-    border-radius: 20px;
-    padding: 0 12px;
-    min-width: 200px;
+    gap: 8px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 12px;
+    min-width: 320px;
+    background: #fff;
   }
 
-  .search-bar input {
+  .search input {
     border: none;
-    background: none;
-    padding: 8px;
-    flex: 1;
     outline: none;
-    font-size: 14px;
+    font: inherit;
+    width: 100%;
+    color: #2a2a2a;
+    background: transparent;
   }
 
-  .btn-search {
-    background: none;
-    border: none;
+  .icon-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
     cursor: pointer;
-    font-size: 16px;
-    padding: 4px;
-  }
-
-  .btn-cart {
     position: relative;
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-size: 20px;
   }
 
   .cart-count {
     position: absolute;
-    top: -8px;
-    right: -8px;
-    background: var(--primary);
-    color: white;
-    width: 20px;
-    height: 20px;
+    right: -6px;
+    top: -6px;
+    background: #111;
+    color: #fff;
+    width: 18px;
+    height: 18px;
     border-radius: 50%;
-    font-size: 11px;
+    font-size: 0.65rem;
     font-weight: 700;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
   }
 
-  .btn-account {
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-size: 20px;
-    padding: 4px;
-  }
-
-  /* Hero Section */
-  .hero {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-    color: white;
-    padding: 60px 24px;
-    text-align: center;
-  }
-
-  .hero-content h2 {
-    font-size: 36px;
-    margin-bottom: 12px;
-  }
-
-  .hero-content p {
-    font-size: 18px;
-    margin-bottom: 24px;
-    opacity: 0.9;
-  }
-
-  /* Main Content */
-  .customer-main {
-    flex: 1;
-    max-width: 1400px;
+  .content {
+    max-width: 1380px;
     width: 100%;
     margin: 0 auto;
-    padding: 32px 24px;
-    gap: 32px;
-  }
-
-  /* Featured Section */
-  .featured-section {
-    margin-bottom: 48px;
-  }
-
-  .featured-section h2 {
-    font-size: 24px;
-    margin-bottom: 24px;
-    color: var(--text-primary);
-  }
-
-  .products-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 20px;
-  }
-
-  .product-card {
-    background: var(--bg-white);
-    border-radius: 8px;
-    padding: 16px;
-    border: 1px solid var(--border);
-    transition: all 0.3s;
-    text-align: center;
-  }
-
-  .product-card:hover {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    transform: translateY(-4px);
-  }
-
-  .product-image {
-    font-size: 48px;
-    margin-bottom: 12px;
-    height: 80px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .product-card h3 {
-    font-size: 14px;
-    font-weight: 600;
-    margin-bottom: 4px;
-    color: var(--text-primary);
-  }
-
-  .brand {
-    font-size: 12px;
-    color: var(--text-secondary);
-    margin-bottom: 8px;
-  }
-
-  .price {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 8px;
-  }
-
-  .current {
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--primary);
-  }
-
-  .original {
-    font-size: 14px;
-    text-decoration: line-through;
-    color: var(--text-secondary);
-  }
-
-  .rating {
-    font-size: 12px;
-    margin-bottom: 12px;
-  }
-
-  .btn-add-cart {
-    width: 100%;
-    padding: 8px;
-    background: var(--primary);
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: 600;
-    font-size: 13px;
-    transition: background 0.3s;
-  }
-
-  .btn-add-cart:hover {
-    background: var(--primary-dark);
-  }
-
-  /* Customer Content Layout */
-  .customer-content {
-    display: grid;
-    grid-template-columns: 280px 1fr;
-    gap: 32px;
-    margin-bottom: 48px;
-  }
-
-  /* Sidebar */
-  .customer-sidebar {
+    padding: 24px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 18px;
   }
 
-  .sidebar-card {
-    background: var(--bg-white);
-    border-radius: 8px;
-    padding: 20px;
-    border: 1px solid var(--border);
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 18px;
   }
 
-  .sidebar-card h3 {
-    font-size: 16px;
-    margin-bottom: 16px;
-    color: var(--text-primary);
-  }
-
-  .account-info {
-    display: flex;
-    gap: 12px;
-    margin-bottom: 16px;
-    align-items: flex-start;
-  }
-
-  .account-avatar {
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    background: var(--primary);
-    color: white;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .account-details {
-    flex: 1;
-  }
-
-  .account-name {
-    font-weight: 600;
-    color: var(--text-primary);
-    margin-bottom: 2px;
-  }
-
-  .account-email {
-    font-size: 13px;
-    color: var(--text-secondary);
-    margin-bottom: 2px;
-  }
-
-  .account-member {
-    font-size: 12px;
-    color: var(--text-secondary);
-  }
-
-  .btn-secondary {
-    width: 100%;
-    padding: 8px;
-    margin-bottom: 8px;
-    background: var(--bg-light);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: 500;
-    font-size: 13px;
-    transition: all 0.3s;
-  }
-
-  .btn-secondary:hover {
-    background: var(--border);
-  }
-
-  .orders-list {
-    margin-bottom: 16px;
-  }
-
-  .order-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 0;
-    border-bottom: 1px solid var(--border);
-    font-size: 13px;
-  }
-
-  .order-item:last-child {
-    border-bottom: none;
-  }
-
-  .order-id {
-    color: var(--text-secondary);
-  }
-
-  .order-status {
-    background: #d1fae5;
-    color: #065f46;
-    padding: 2px 8px;
-    border-radius: 4px;
-    font-size: 11px;
-    font-weight: 600;
-  }
-
-  .favorite-count {
-    color: var(--text-secondary);
-    font-size: 14px;
-    margin-bottom: 12px;
-  }
-
-  /* Content Area */
-  .customer-content-area {
-    display: flex;
-    flex-direction: column;
-    gap: 32px;
-  }
-
-  /* Shopping Cart */
-  .shopping-cart {
-    background: var(--bg-white);
-    border-radius: 8px;
-    padding: 20px;
-    border: 1px solid var(--border);
-  }
-
-  .shopping-cart h3 {
-    font-size: 18px;
-    margin-bottom: 20px;
-    color: var(--text-primary);
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .cart-items {
-    margin-bottom: 20px;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 20px;
-  }
-
-  .cart-item {
-    display: flex;
-    gap: 16px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--border);
-    align-items: center;
-  }
-
-  .cart-item:last-child {
-    border-bottom: none;
-  }
-
-  .item-image {
-    font-size: 32px;
-    width: 60px;
-    height: 60px;
-    background: var(--bg-light);
-    border-radius: 6px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .item-details {
-    flex: 1;
-  }
-
-  .item-details h4 {
-    font-size: 14px;
-    color: var(--text-primary);
-    margin-bottom: 4px;
-  }
-
-  .item-details p {
-    font-size: 12px;
-    color: var(--text-secondary);
-  }
-
-  .item-price {
-    font-weight: 600;
-    color: var(--primary);
-    font-size: 14px;
-  }
-
-  .cart-summary {
-    margin-bottom: 16px;
-  }
-
-  .summary-row {
-    display: flex;
-    justify-content: space-between;
-    padding: 8px 0;
-    font-size: 14px;
-    color: var(--text-secondary);
-    border-bottom: 1px solid var(--border);
-  }
-
-  .summary-row.total {
-    border-bottom: none;
-    border-top: 2px solid var(--border);
-    font-weight: 700;
-    color: var(--text-primary);
-    font-size: 16px;
-    padding-top: 12px;
-    padding-bottom: 0;
-  }
-
-  .btn-checkout {
-    width: 100%;
-    padding: 12px;
-    background: var(--primary);
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: 600;
-    font-size: 14px;
-    transition: background 0.3s;
-  }
-
-  .btn-checkout:hover {
-    background: var(--primary-dark);
-  }
-
-  /* Users Section */
-  .users-section {
-    background: var(--bg-white);
-    border-radius: 8px;
-    padding: 20px;
-    border: 1px solid var(--border);
-  }
-
-  .users-section h3 {
-    font-size: 18px;
-    margin-bottom: 8px;
-    color: var(--text-primary);
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .section-desc {
-    color: var(--text-secondary);
-    font-size: 13px;
-    margin-bottom: 20px;
-  }
-
-  .users-profiles {
+  .hero {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    grid-template-columns: 1.8fr 1fr;
     gap: 16px;
   }
 
-  .profile-card {
-    width: 100%;
+  .hero-copy,
+  .hero-panel {
+    border-radius: 18px;
+    border: 1px solid #d8d1c5;
   }
 
-  .empty-message {
-    text-align: center;
-    padding: 40px 20px;
-    color: var(--text-secondary);
+  .hero-copy {
+    padding: 28px;
+    background:
+      linear-gradient(125deg, #111723 0%, #1f2937 58%, #263346 100%);
+    color: #f8fafc;
   }
 
-  .badge-inline {
-    background: #fef3c7;
-    color: #92400e;
-    padding: 4px 12px;
-    border-radius: 4px;
-    font-size: 12px;
-    font-weight: 600;
+  .eyebrow {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
   }
 
-  /* Info Section */
-  .info-section {
-    background: var(--bg-white);
-    border-radius: 8px;
-    padding: 40px 24px;
-    border: 1px solid var(--border);
-  }
-
-  .info-section h2 {
-    font-size: 24px;
-    margin-bottom: 32px;
-    text-align: center;
-    color: var(--text-primary);
-  }
-
-  .benefits {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 24px;
-  }
-
-  .benefit {
-    text-align: center;
-  }
-
-  .benefit-icon {
-    font-size: 40px;
-    display: block;
+  .hero-copy h2 {
+    font-family: "Space Grotesk", "Verdana", sans-serif;
+    font-size: 2.1rem;
+    line-height: 1.08;
+    max-width: 620px;
     margin-bottom: 12px;
   }
 
-  .benefit h4 {
-    font-size: 16px;
-    margin-bottom: 8px;
-    color: var(--text-primary);
+  .hero-copy p {
+    color: #d3dae5;
+    max-width: 620px;
+    line-height: 1.5;
   }
 
-  .benefit p {
-    font-size: 13px;
-    color: var(--text-secondary);
+  .hero-cta {
+    margin-top: 22px;
+    display: flex;
+    gap: 10px;
   }
 
-  /* Buttons */
+  .btn-primary,
+  .btn-ghost,
+  .btn-panel {
+    border-radius: 12px;
+    padding: 10px 16px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
   .btn-primary {
-    padding: 12px 32px;
-    background: white;
-    color: var(--primary);
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: 600;
-    transition: all 0.3s;
+    border: 1px solid var(--primary);
+    background: var(--primary);
+    color: #fff;
   }
 
   .btn-primary:hover {
-    transform: scale(1.05);
-    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+    background: var(--primary-deep);
   }
 
-  /* Footer */
-  .customer-footer {
-    background: var(--text-primary);
-    color: white;
-    margin-top: 48px;
+  .btn-ghost {
+    border: 1px solid #556074;
+    background: #283244;
+    color: #e5ebf7;
   }
 
-  .footer-content {
-    max-width: 1400px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    padding: 32px 24px;
-    gap: 24px;
+  .hero-panel {
+    padding: 22px;
+    background: linear-gradient(155deg, #fffaf1 0%, #f2e7d1 100%);
   }
 
-  .footer-section h4 {
-    margin-bottom: 12px;
-    font-size: 14px;
+  .panel-label {
+    color: #855c0e;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
   }
 
-  .footer-section a {
-    display: block;
-    color: rgba(255, 255, 255, 0.7);
-    text-decoration: none;
-    font-size: 13px;
-    margin-bottom: 8px;
-    transition: color 0.3s;
+  .hero-panel h3 {
+    margin-top: 6px;
+    font-size: 1.35rem;
   }
 
-  .footer-section a:hover {
-    color: white;
-  }
-
-  .social-links {
+  .price-row {
+    margin-top: 10px;
     display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .now {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #111;
+  }
+
+  .was {
+    color: #7b7b7b;
+    text-decoration: line-through;
+  }
+
+  .panel-note {
+    color: #4b5563;
+    margin-top: 8px;
+    line-height: 1.5;
+  }
+
+  .btn-panel {
+    margin-top: 16px;
+    width: 100%;
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+  }
+
+  .category-rail {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+
+  .chip {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 14px;
+    background: #fff;
+    color: #3f3f46;
+    cursor: pointer;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+
+  .chip.active {
+    background: #111;
+    border-color: #111;
+    color: #fff;
+  }
+
+  .store-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .catalog {
+    padding: 18px;
+  }
+
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .section-head h3 {
+    font-size: 1.1rem;
+  }
+
+  .section-head a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 0.88rem;
+  }
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
     gap: 12px;
   }
 
-  .social-links a {
-    display: inline-block;
-    font-size: 18px;
-    margin-bottom: 0;
+  .product-card {
+    border: 1px solid #e7e1d6;
+    border-radius: 14px;
+    padding: 12px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
   }
 
-  .footer-bottom {
-    text-align: center;
-    padding: 16px 24px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 13px;
+  .thumb {
+    height: 86px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
   }
 
-  /* Responsive */
-  @media (max-width: 1024px) {
-    .products-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
+  .gradient-a { background: linear-gradient(135deg, #fde2d8, #fbc0a7); }
+  .gradient-b { background: linear-gradient(135deg, #d9f2e8, #afe6d4); }
+  .gradient-c { background: linear-gradient(135deg, #e6e8ff, #c7cdfb); }
+  .gradient-d { background: linear-gradient(135deg, #fee7d5, #ffd3a6); }
+  .gradient-e { background: linear-gradient(135deg, #e5f6ff, #bde9ff); }
+  .gradient-f { background: linear-gradient(135deg, #efe8ff, #ddd0ff); }
 
-    .customer-content {
+  .product-card h4 {
+    font-size: 0.94rem;
+    font-weight: 800;
+  }
+
+  .meta {
+    color: var(--muted);
+    font-size: 0.78rem;
+  }
+
+  .price-line {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .new-price {
+    font-weight: 800;
+  }
+
+  .old-price {
+    font-size: 0.82rem;
+    text-decoration: line-through;
+    color: #8a8a8a;
+  }
+
+  .mini-btn {
+    margin-top: 4px;
+    border: 1px solid #1f2937;
+    background: #1f2937;
+    color: #fff;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.82rem;
+  }
+
+  .side-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .cart-panel,
+  .loyalty-panel,
+  .community-panel {
+    padding: 16px;
+  }
+
+  .section-head.compact {
+    margin-bottom: 10px;
+  }
+
+  .pill {
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: #f2f4f7;
+    color: #334155;
+  }
+
+  .pill.shared {
+    background: #fff3c4;
+    color: #7c5800;
+  }
+
+  .line-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #d8d8d8;
+    font-size: 0.9rem;
+  }
+
+  .summary {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .summary div {
+    display: flex;
+    justify-content: space-between;
+    color: #475569;
+    font-size: 0.88rem;
+  }
+
+  .summary .total {
+    color: #0f172a;
+    font-weight: 800;
+    border-top: 1px solid #dce3eb;
+    padding-top: 8px;
+    margin-top: 4px;
+  }
+
+  .wide {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .loyalty-panel p {
+    color: #4b5563;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin-top: 4px;
+    margin-bottom: 10px;
+  }
+
+  .progress {
+    height: 10px;
+    background: #eceff3;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .bar {
+    display: block;
+    width: 72%;
+    height: 100%;
+    background: linear-gradient(90deg, #b6451b, #de7f3f);
+  }
+
+  .member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 10px;
+  }
+
+  .empty {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .value-strip {
+    padding: 14px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(120px, 1fr));
+    gap: 8px;
+  }
+
+  .value-strip article {
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    padding: 12px;
+    background: #fff;
+  }
+
+  .value-strip h4 {
+    font-size: 0.88rem;
+    margin-bottom: 4px;
+  }
+
+  .value-strip p {
+    color: #667085;
+    font-size: 0.8rem;
+  }
+
+  .footer {
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+    background: #f8f8f5;
+  }
+
+  .footer-inner {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #52525b;
+    font-size: 0.86rem;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 14px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    color: #3f3f46;
+  }
+
+  @media (max-width: 1180px) {
+    .topbar {
       grid-template-columns: 1fr;
+      gap: 14px;
     }
 
-    .navbar {
-      gap: 16px;
+    .menu {
+      justify-content: flex-start;
+      overflow-x: auto;
     }
 
-    .nav-links {
-      display: none;
-    }
-  }
-
-  @media (max-width: 768px) {
-    .navbar {
-      flex-direction: column;
-      gap: 12px;
-      padding: 12px;
+    .actions {
+      justify-content: space-between;
     }
 
-    .navbar-right {
+    .search {
+      min-width: 0;
       width: 100%;
     }
 
-    .search-bar {
-      min-width: unset;
-      flex: 1;
-    }
-
-    .products-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero-content h2 {
-      font-size: 28px;
-    }
-
-    .hero {
-      padding: 40px 24px;
+    .hero,
+    .store-grid {
+      grid-template-columns: 1fr;
     }
   }
 
-  @media (max-width: 480px) {
-    .products-grid {
+  @media (max-width: 860px) {
+    .product-grid {
+      grid-template-columns: repeat(2, minmax(140px, 1fr));
+    }
+
+    .value-strip {
+      grid-template-columns: repeat(2, minmax(120px, 1fr));
+    }
+  }
+
+  @media (max-width: 620px) {
+    .content {
+      padding: 14px;
+    }
+
+    .hero-copy {
+      padding: 18px;
+    }
+
+    .hero-copy h2 {
+      font-size: 1.45rem;
+    }
+
+    .product-grid,
+    .value-strip {
       grid-template-columns: 1fr;
     }
 
-    .hero-content h2 {
-      font-size: 24px;
-    }
-
-    .benefits {
-      grid-template-columns: 1fr;
-    }
-
-    .footer-content {
-      grid-template-columns: 1fr;
+    .footer-inner {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
     }
   }
 </style>
