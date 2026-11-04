@@ -1,59 +1,46 @@
-# AngularWorkspacePoc
+# Angular Workspace PoC
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.2.
+Can two Angular apps live in one workspace and share code cleanly, without a monorepo tool like Nx? This repo tests that with the Angular CLI alone.
 
-## Development server
+## Setup
 
-To start a local development server, run:
-
-```bash
-ng serve
+```
+projects/
+├── admin-portal/      user management dashboard   (port 4200)
+├── customer-portal/   storefront and community    (port 4201)
+└── shared/            models, services, components, validators
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Both apps import from `@shared/*`. The shared library holds:
 
-## Code scaffolding
+- a `User` model
+- a signal-based `UserService` with CRUD
+- a standalone `UserCardComponent`
+- form validators for email, password, and phone
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## What it tests
 
-```bash
-ng generate component component-name
-```
+1. Two apps running independently in one workspace
+2. Code shared through a library with a public API
+3. A change in shared code reaching both apps
+4. Boundary violations: what happens when one app imports from the other
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Findings
 
-```bash
-ng generate --help
-```
+- Sharing code across apps works with a path alias and a library public API. No extra tooling needed.
+- Each app builds and runs on its own (about 63 kB gzipped each).
+- **The Angular CLI does not enforce boundaries.** An app can import another app's code and it compiles. Keeping the structure clean depends on discipline and code review.
 
-## Building
+That last point is why the follow-up, [monorepo-architecture-poc](https://github.com/Sakib963/monorepo-architecture-poc), moves to a monorepo setup.
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Run it
 
 ```bash
-ng test
+npm install
+npm run start:both     # admin on 4200, customer on 4201
+npm run build:both
 ```
 
-## Running end-to-end tests
+Full breakdown of what is shared and how each app uses it: [SHARED_CODE_DOCUMENTATION.md](SHARED_CODE_DOCUMENTATION.md)
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Built with Angular 21.
